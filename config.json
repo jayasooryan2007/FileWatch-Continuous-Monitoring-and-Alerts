@@ -1,0 +1,4 @@
+{
+    "interval": 5,
+    "ignore": ["*.tmp", ".git", "*.log"]
+}
